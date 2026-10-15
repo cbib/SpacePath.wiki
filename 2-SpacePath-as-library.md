@@ -12,7 +12,7 @@ import SpacePath.core.method as spm
 
 ### Recommended folder structure
 
-The recommended folder structure mirrors the [command-line usage](/1-SpacePath-in-the-command-line.md#spacepath-in-the-command-line). The same provided **example data** is used for demonstration:
+The recommended folder structure mirrors the [[ command-line usage | 1-SpacePath-in-the-command-line ]]. The same provided **example data** is used for demonstration:
 
 ```
 $working_dir 
@@ -202,4 +202,4 @@ pathway. With our parameter (`min_set_size=2`) the scores are only computed for 
 The pathways coverage is reported to be low in metabolomics, and extremely low in lipidomics profiles. 
 In view of this, `SpacePath.core` library offers dedicated methods to handle with this situation. Special cases represented by
 (i) the usage of **Wikipathways**, and (ii) the mapping expansion, are both
-shown, with code snippets, in section [3-Supplementary-information-library](/3-Supplementary-information-library.md#supplementary-information). 
+shown, with code snippets, in section [[ 3-Supplementary-information-library-usage | 3-Supplementary-information-library-usage ]].
