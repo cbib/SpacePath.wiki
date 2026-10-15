@@ -20,7 +20,8 @@ The **input data** that is expected by SpacePath comprises:
 * Reference tables of mappings (of compound identifiers) as tab-delimited .tsv files
 * Pathways and their compounds as tab-delimited files
 
-Before digging into the specifics of the input data formats, we recommend to download and rapidly inspect the [provided datasets examples](/0-Getting-ready.md#provided-example-spatial-metabolomicslipidomics-datasets) which follow an standardized **input data structure**.
+Before digging into the specifics of the input data formats, we recommend to download and rapidly inspect the [provided datasets examples](#provided-example-spatial-metabolomicslipidomics-datasets) which follow an standardized **input data structure**.
+
 
 
 ## Provided example spatial metabolomics/lipidomics datasets
