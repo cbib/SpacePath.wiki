@@ -48,12 +48,14 @@ The input data structure is the same whether the user chooses to use the command
 _Important_ : this structure assumes that `SpacePath` is used in its local clone version, but when installing from PyPI, the clones SpacePath
  folder does not exist in the working directory.
 
-Details about input data formats are provided in the section [Expected-data-formats](0-Getting-ready.md#expected-data-formats). 
+Details about input data formats are provided in the section [Expected-data-formats](#expected-data-formats). 
 
 
 ## Proceeding to Execution ⚙️
 
-For running SpacePath in the command line on the downloaded example data the user must go to the section [SpacePath-in-the-command-line](/1-SpacePath-in-the-command-line.md#spacepath-in-the-command-line)
+For running SpacePath in the command line on the downloaded example data the user must go to the section [[1-SpacePath-in-the-command-line | 1-SpacePath-in-the-command-line ]]
+
+
 
 <br>
 
