@@ -202,4 +202,4 @@ pathway. With our parameter (`min_set_size=2`) the scores are only computed for 
 The pathways coverage is reported to be low in metabolomics, and extremely low in lipidomics profiles. 
 In view of this, `SpacePath.core` library offers dedicated methods to handle with this situation. Special cases represented by
 (i) the usage of **Wikipathways**, and (ii) the mapping expansion, are both
-shown, with code snippets, in section [[ 3-Supplementary-information-library-usage | 3-Supplementary-information-library-usage ]].
+shown, with code snippets, in section [[ 3 Supplementary information: library usage | 3-Supplementary-information:-library-usage ]].
