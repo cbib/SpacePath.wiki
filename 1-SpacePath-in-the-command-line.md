@@ -15,7 +15,7 @@ The explanation of the positional arguments is obtained by invoking the `SpacePa
 
 ## Running the analysis on the example data in the command line
 
-The **example** provided data, after download (as explained in [0-getting-ready](/0-Getting-ready.md#0-getting-ready-for-spacepath-usage)), comes already structured:
+The **example** provided data, after download (as explained in [[0-getting-ready]]), comes already structured:
 
 ```
 $working_dir     # working directory
@@ -74,7 +74,7 @@ mkdir example-figures  # create empty folder for visualization outputs
 SpacePath my_parameters/example-datasets-parameters.tsv examples-sm-data example-figures 
 ```
 
-Details about the expected columns of the **parameters** .tsv file are provided in the section [The parameters file](/1-SpacePath-in-the-command-line.md#the-parameters-file-command-line-only) 
+Details about the expected columns of the **parameters** .tsv file are provided in the section [The parameters file](#the-parameters-file-command-line-only) 
 
 <br>
 
