@@ -1,5 +1,3 @@
-Welcome to the SpacePath wiki!
-
 # 🌌 SpacePath Wiki
 
 Welcome to the Wiki page of **SpacePath**!
