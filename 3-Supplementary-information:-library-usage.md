@@ -1,4 +1,4 @@
-# Supplementary information 
+# Supplementary information: library usage 
 
 This section showcases code snippets for handling special cases using our `SpacePath.core` library.
 
