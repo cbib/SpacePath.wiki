@@ -20,7 +20,7 @@ This guide assumes that you have already installed SpacePath as specified in its
 ## 📚 **Table of Contents**
    **Section** | **Description** |
  |-------------|----------------|
- | [🚀 Getting Ready](/0-Getting-ready.md#0-getting-ready) | Modalities of use of SpacePath and how to access example datasets. |
+ | [🚀 Getting Ready](#0-Getting-ready#0-getting-ready-for-spacepath-usage) | Modalities of use of SpacePath and how to access example datasets. |
  | [💻 Command-Line Usage](/1-SpacePath-in-the-command-line.md#spacepath-in-the-command-line) | Run SpacePath from the terminal for seamless analyses. |
  | [📦 Library Usage](/2-SpacePath-as-library.md#how-to-use-the-spacepathcore-library) | Use SpacePath as a Python library to integrate it into your workflow. |
  | [📦 Supplementary Information](/3-Supplementary-information-library.md#supplementary-information) | Handle special cases with the SpacePath core library. |
