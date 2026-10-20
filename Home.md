@@ -27,3 +27,7 @@ This guide assumes that you have already installed SpacePath as specified in its
 
 -----
 
+### News
+
+SpacePath is available at [PyPI](https://pypi.org/project/SpacePath/) 🎉  
+
