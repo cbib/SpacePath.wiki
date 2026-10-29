@@ -50,9 +50,9 @@ this command will run the full analysis in ~5 minutes of runtime.
 
 ### Using SpacePath after install from PyPI
 
-#### On the provided example datasets
+If the user installed SpacePath from PyPI (this is, using `pip install SpacePath`), the file of **parameters** (.tsv) of the example datasets can be downloaded from [here](https://github.com/cbib/SpacePath/blob/main/datasets_parameters/example-datasets-parameters.tsv), by clicking on the download button (on the right side of the file preview):  
 
-If the user installed SpacePath from PyPI, the file of **parameters** (.tsv) of the example datasets can be downloaded from [here](https://github.com/cbib/SpacePath/blob/main/datasets_parameters/example-datasets-parameters.tsv). 
+<img width="210" height="50" alt="dowl-button" src="https://github.com/user-attachments/assets/ebf5c879-02f3-4ea3-ba04-f57ac13e9ed9" />
 
 Place the downloaded `example-datasets-parameters.tsv` within the folder of your choice, e.g.`my_parameters/`:
 
