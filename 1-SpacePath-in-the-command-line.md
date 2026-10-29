@@ -89,18 +89,22 @@ The .tsv files are shipped inside the folder `SpacePath/datasets_parameters/`. T
 ### Case B: using the PyPI installed package
 In this case, the user is kindly asked to download the .tsv parameters files, provided at the following links: 
  * [here](https://github.com/cbib/SpacePath/blob/main/datasets_parameters/inhouse-datasets-parameters.tsv): corresponding to the in-house datasets, and
- * [here](https://github.com/cbib/SpacePath/blob/main/datasets_parameters/public-datasets-parameters.tsv): corresponding to the for the public datasets
+ * [here](https://github.com/cbib/SpacePath/blob/main/datasets_parameters/public-datasets-parameters.tsv): corresponding to the public datasets
 
-Using the download button (on the right side): 
+by clicking on the download button (on the right side of the file preview):  
 
-<img width="200" height="50" alt="dowl-button" src="https://github.com/user-attachments/assets/ebf5c879-02f3-4ea3-ba04-f57ac13e9ed9" />
+<img width="210" height="50" alt="dowl-button" src="https://github.com/user-attachments/assets/ebf5c879-02f3-4ea3-ba04-f57ac13e9ed9" />
 
 
 The user must save these files within a folder of his/her choice, as it was illustrated for the example data in the [Using SpacePath after install from PyPI](#using-spacepath-after-install-from-pypi) section. After this, everything is ready to [Run the Bash commands](#run-the-bash-commands).
 
 ### Run the Bash commands
 
-The Bash commands (accepting the .tsv parameters files of the in-house and public datasets) are provided [here](https://github.com/cbib/SpacePath/tree/main/cmd). The user may only adjust the paths of the files and folders defined within these Bash commands, coherently to his/her folder structure.
+The Bash commands (invoking the .tsv parameters files of the in-house and public datasets) are provided [here](https://github.com/cbib/SpacePath/tree/main/cmd):
+* `run_inhouse_data.sh`
+* `run_public_data.sh`
+
+The user is kindly invited to adjust the paths of the files and folders defined within these Bash commands, coherently to his/her folder structure.
 
 <br>
 
