@@ -28,8 +28,6 @@ $working_dir     # working directory
 │    
 ```
 
-**SpacePath will run from any location**, by simply loading the virtual environment used for install (conda, micromamba, etc), whether if using `pip` or `poetry`. Also, it will run from any location whether using a **local clone** or the installed package via **PyPI**.
-
 **SpacePath will run from any location** by simply loading the virtual environment used for installation (Conda, Micromamba, etc.), whether using a local clone, or the package installed via PyPI.
 
 ### Using a clone of SpacePath
@@ -49,11 +47,14 @@ SpacePath SpacePath/datasets_parameters/example-datasets-parameters.tsv examples
 ```
 this command will run the full analysis in ~5 minutes of runtime.
 
+
 ### Using SpacePath after install from PyPI
 
-If the user installed SpacePath from PyPI, the file of parameters (.tsv) can be downloaded from [here](https://github.com/cbib/SpacePath/blob/main/datasets_parameters/example-datasets-parameters.tsv). 
+#### On the provided example datasets
 
-Place the `example-datasets-parameters.tsv` within the folder of your choice, e.g.`my_parameters/`:
+If the user installed SpacePath from PyPI, the file of **parameters** (.tsv) of the example datasets can be downloaded from [here](https://github.com/cbib/SpacePath/blob/main/datasets_parameters/example-datasets-parameters.tsv). 
+
+Place the downloaded `example-datasets-parameters.tsv` within the folder of your choice, e.g.`my_parameters/`:
 
 ```
 $working_dir     # working directory
@@ -74,9 +75,35 @@ mkdir example-figures  # create empty folder for visualization outputs
 SpacePath my_parameters/example-datasets-parameters.tsv examples-sm-data example-figures 
 ```
 
-Details about the expected columns of the **parameters** .tsv file are provided in the section [The parameters file](#the-parameters-file-command-line-only) 
+Details about the expected columns of the **parameters** .tsv file are provided in the section [The parameters file](#the-parameters-file-command-line-only). The format is constant for any input dataset. 
 
 <br>
+
+## Running the analysis on the full datasets collection of the SpacePath manuscript
+
+For running the analysis on command-line modality on the full datasets collection of the SpacePath manuscript, the user has free access to the corresponding .tsv parameters files:
+
+### Case A: using with a local clone of the package
+The .tsv files are shipped inside the folder `SpacePath/datasets_parameters/`. The user is not required to do any action there, and can go directly to [Run the Bash commands](#run-the-bash-commands).
+
+### Case B: using the PyPI installed package
+In this case, the user is kindly asked to download the .tsv parameters files, provided at the following links: 
+ * [here](https://github.com/cbib/SpacePath/blob/main/datasets_parameters/inhouse-datasets-parameters.tsv): corresponding to the in-house datasets, and
+ * [here](https://github.com/cbib/SpacePath/blob/main/datasets_parameters/public-datasets-parameters.tsv): corresponding to the for the public datasets
+
+Using the download button (on the right side): 
+
+<img width="200" height="50" alt="dowl-button" src="https://github.com/user-attachments/assets/ebf5c879-02f3-4ea3-ba04-f57ac13e9ed9" />
+
+
+The user must save these files within a folder of his/her choice, as it was illustrated for the example data in the [Using SpacePath after install from PyPI](#using-spacepath-after-install-from-pypi) section. After this, everything is ready to [Run the Bash commands](#run-the-bash-commands).
+
+### Run the Bash commands
+
+The Bash commands (accepting the .tsv parameters files of the in-house and public datasets) are provided [here](https://github.com/cbib/SpacePath/tree/main/cmd). The user may only adjust the paths of the files and folders defined within these Bash commands, coherently to his/her folder structure.
+
+<br>
+
 
 
 ---
