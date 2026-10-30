@@ -2,7 +2,7 @@
 
 Welcome to the Wiki page of **SpacePath**!
 
-This is a comprehensive guide to using **SpacePath** for the functional-centric analysis of spatial metabolomics and lipidomics ([Figure 1](https://github.com/cbib/SpacePath/wiki#figure-1-spacepath-framework-overview)). Below, you’ll find structured documentation to help you **get started, run analyses, and troubleshoot** with ease.
+This is a comprehensive guide to using **SpacePath** for the functional-centric analysis of spatial metabolomics and lipidomics ([Figure 1](https://github.com/cbib/SpacePath/wiki#figure-1-spacepath-framework-overview)). You will find structured documentation to help you **get started, run analyses, and troubleshoot** with ease.
 
 
 SpacePath isn’t just a tool—it’s a **versatile framework** that integrates seamlessly into **your custom pipelines and Jupyter notebooks**.
@@ -30,6 +30,7 @@ This guide assumes that you have already installed SpacePath as specified in its
  | [📦 Library Usage](https://github.com/cbib/SpacePath/wiki/2-SpacePath-as-library) | Use SpacePath as a Python library to integrate it into your workflow. |
  | [📦 Supplementary Information](https://github.com/cbib/SpacePath/wiki/3-Supplementary-information:-library-usage) | Handle special cases with the SpacePath core library. |
  | [❓ Getting Help](https://github.com/cbib/SpacePath/wiki/4-Getting-Help) | Find support, FAQs, and troubleshooting tips. |
+
 
 #### Figure 1. SpacePath framework overview
 
